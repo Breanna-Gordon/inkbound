@@ -112,7 +112,3 @@ def save_sketch(image, label, folder="data/player_sketches"):
     out = Path(folder) / label.replace("/", "-")
     out.mkdir(parents=True, exist_ok=True)
     image.save(out / f"{len(list(out.glob('*.png'))) + 1:04d}.png")
-
-
-if __name__ == "__main__":
-    print(recognise(Image.open("test_sketch.png").convert("RGB")))
